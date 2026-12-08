@@ -16,7 +16,7 @@ The build machinery is [pocket-debs](https://github.com/masterxq/pocket-debs), i
     PAKETE_ARCH=amd64 ./bau.sh bau alle   # native test build on an amd64 host
 
 CI: `.github/workflows/bau.yml` runs the reusable build workflow of pocket-debs (`pakete.yml`, at the commit of the
-submodule) on the GitHub arm64 runner for every push to `main`, for pull requests, weekly and on request. Only
+submodule) on the GitHub arm64 runner for every push to `main`, for pull requests, twice a week and on request. Only
 recipes whose input key changed are built, in the stages of the build order below (a stage takes the packages of
 the earlier ones from the same run); results and compiler caches are kept in the Actions cache of this repository.
 Every run uploads one artifact per package (`<source>_<version>`) and `apt-repo` with the whole APT repository
